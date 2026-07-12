@@ -1,0 +1,88 @@
+{
+  "source_cohort": "CoMMpass RNA-seq; outcome-blind PC1 loadings",
+  "external_cohort": "GSE24080 Affymetrix GPL570",
+  "signature_rule_frozen_before_external_outcomes": "top 200 unique genes by absolute CoMMpass PC1 loading",
+  "n_signature_genes": 200,
+  "n_signature_genes_mapped_and_used": 191,
+  "external_standardization": "probes collapsed by median; gene centering/scaling and final score scaling estimated in the predefined MAQC Training subset and applied unchanged to Validation",
+  "results": [
+    {
+      "subset": "Training",
+      "outcome": "os_24m",
+      "n": 340,
+      "events": 51,
+      "frozen_score_auc": 0.6351177149060316,
+      "frozen_score_auc_ci95": [
+        0.5418595946661636,
+        0.7237412169052795
+      ],
+      "adjusted_score_odds_ratio_per_sd": 1.6989359952730543,
+      "adjusted_score_or_ci95_hc1": [
+        1.2157802301813134,
+        2.3740997298533038
+      ],
+      "adjusted_score_p_hc1": 0.001906231425270906,
+      "refit_model_auc_apparent": 0.6391885473912748,
+      "refit_model_brier_apparent": 0.12012411453686497
+    },
+    {
+      "subset": "Training",
+      "outcome": "efs_24m",
+      "n": 340,
+      "events": 83,
+      "frozen_score_auc": 0.7059209601050115,
+      "frozen_score_auc_ci95": [
+        0.6365470934924218,
+        0.7686586645776098
+      ],
+      "adjusted_score_odds_ratio_per_sd": 2.286937161282332,
+      "adjusted_score_or_ci95_hc1": [
+        1.6795644619713876,
+        3.113951085578035
+      ],
+      "adjusted_score_p_hc1": 1.5004246187978858e-07,
+      "refit_model_auc_apparent": 0.7069992030378323,
+      "refit_model_brier_apparent": 0.16028658166455675
+    },
+    {
+      "subset": "Validation",
+      "outcome": "os_24m",
+      "n": 214,
+      "events": 27,
+      "frozen_score_auc": 0.6486432957021191,
+      "frozen_score_auc_ci95": [
+        0.5246857609825339,
+        0.7679136139354066
+      ],
+      "adjusted_score_odds_ratio_per_sd": 1.6021640123249183,
+      "adjusted_score_or_ci95_hc1": [
+        1.0626194206263335,
+        2.4156621576481925
+      ],
+      "adjusted_score_p_hc1": 0.024454316293094594,
+      "refit_model_auc_apparent": 0.7462863933452168,
+      "refit_model_brier_apparent": 0.1012933538094593
+    },
+    {
+      "subset": "Validation",
+      "outcome": "efs_24m",
+      "n": 214,
+      "events": 34,
+      "frozen_score_auc": 0.6669934640522877,
+      "frozen_score_auc_ci95": [
+        0.5635470178288132,
+        0.7706674392705157
+      ],
+      "adjusted_score_odds_ratio_per_sd": 1.6170349775680493,
+      "adjusted_score_or_ci95_hc1": [
+        1.1369810465007655,
+        2.299776347834433
+      ],
+      "adjusted_score_p_hc1": 0.007486707575332795,
+      "refit_model_auc_apparent": 0.7133986928104575,
+      "refit_model_brier_apparent": 0.12496901217506803
+    }
+  ],
+  "interpretation_boundary": "This tests molecular/prognostic transportability only. GSE24080 has no treatment arm, so it cannot validate a causal treatment effect or treatment-effect heterogeneity.",
+  "model_boundary": "Frozen-score AUC is externally evaluated. Adjusted odds ratios and apparent multivariable metrics are refit within each external subset and are not external calibration estimates."
+}

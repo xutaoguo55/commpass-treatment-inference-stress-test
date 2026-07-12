@@ -1,0 +1,15 @@
+{
+  "category_counts": {
+    "calibration_uncertainty": 2,
+    "causal_treatment_effect": 9,
+    "clinical_patient": 31,
+    "explainability_fairness": 26,
+    "graph_network": 52,
+    "longitudinal": 7,
+    "machine_deep_learning": 97,
+    "multiomics": 22,
+    "single_cell": 6,
+    "survival_outcome": 23
+  },
+  "n_records": 315
+}

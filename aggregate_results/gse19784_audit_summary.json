@@ -1,0 +1,13 @@
+{
+  "n_samples": 328,
+  "n_expression_probes": 54675,
+  "study_group_counts": {
+    "1": 185,
+    "2": 143
+  },
+  "iss_available": 328,
+  "cluster_available": 328,
+  "survival_or_event_columns": [],
+  "treatment_mapping_status": "study_group is present, but group-to-regimen mapping must be sourced from trial documentation rather than guessed",
+  "external_validation_status": "Expression and randomized study group are public; individual survival/event fields are absent from the GEO series matrix, so patient-level treatment-effect validation is not currently reproducible from GEO alone."
+}

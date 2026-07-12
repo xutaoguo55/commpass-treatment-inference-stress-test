@@ -1,0 +1,286 @@
+{
+  "mortality": {
+    "n": 495,
+    "events": 63,
+    "outcome_observed": 395,
+    "mar_aipw_rd_mean": 0.050803534369014094,
+    "mnar_grid": [
+      {
+        "delta_alkylator": -2.0,
+        "delta_imid": -2.0,
+        "mean_risk_difference": -0.006419891553090903
+      },
+      {
+        "delta_alkylator": -2.0,
+        "delta_imid": -1.0,
+        "mean_risk_difference": 0.0015867777546937898
+      },
+      {
+        "delta_alkylator": -2.0,
+        "delta_imid": 0.0,
+        "mean_risk_difference": 0.019803583948499737
+      },
+      {
+        "delta_alkylator": -2.0,
+        "delta_imid": 1.0,
+        "mean_risk_difference": 0.0541428330239511
+      },
+      {
+        "delta_alkylator": -2.0,
+        "delta_imid": 2.0,
+        "mean_risk_difference": 0.10112501313020472
+      },
+      {
+        "delta_alkylator": -1.0,
+        "delta_imid": -2.0,
+        "mean_risk_difference": -0.014674206354848143
+      },
+      {
+        "delta_alkylator": -1.0,
+        "delta_imid": -1.0,
+        "mean_risk_difference": -0.00666753704706345
+      },
+      {
+        "delta_alkylator": -1.0,
+        "delta_imid": 0.0,
+        "mean_risk_difference": 0.0115492691467425
+      },
+      {
+        "delta_alkylator": -1.0,
+        "delta_imid": 1.0,
+        "mean_risk_difference": 0.04588851822219387
+      },
+      {
+        "delta_alkylator": -1.0,
+        "delta_imid": 2.0,
+        "mean_risk_difference": 0.09287069832844748
+      },
+      {
+        "delta_alkylator": 0.0,
+        "delta_imid": -2.0,
+        "mean_risk_difference": -0.03340615186254068
+      },
+      {
+        "delta_alkylator": 0.0,
+        "delta_imid": -1.0,
+        "mean_risk_difference": -0.025399482554755975
+      },
+      {
+        "delta_alkylator": 0.0,
+        "delta_imid": 0.0,
+        "mean_risk_difference": -0.007182676360950026
+      },
+      {
+        "delta_alkylator": 0.0,
+        "delta_imid": 1.0,
+        "mean_risk_difference": 0.027156572714501344
+      },
+      {
+        "delta_alkylator": 0.0,
+        "delta_imid": 2.0,
+        "mean_risk_difference": 0.07413875282075497
+      },
+      {
+        "delta_alkylator": 1.0,
+        "delta_imid": -2.0,
+        "mean_risk_difference": -0.06828830967943164
+      },
+      {
+        "delta_alkylator": 1.0,
+        "delta_imid": -1.0,
+        "mean_risk_difference": -0.06028164037164696
+      },
+      {
+        "delta_alkylator": 1.0,
+        "delta_imid": 0.0,
+        "mean_risk_difference": -0.042064834177841015
+      },
+      {
+        "delta_alkylator": 1.0,
+        "delta_imid": 1.0,
+        "mean_risk_difference": -0.007725585102389652
+      },
+      {
+        "delta_alkylator": 1.0,
+        "delta_imid": 2.0,
+        "mean_risk_difference": 0.039256595003863956
+      },
+      {
+        "delta_alkylator": 2.0,
+        "delta_imid": -2.0,
+        "mean_risk_difference": -0.1150273969573347
+      },
+      {
+        "delta_alkylator": 2.0,
+        "delta_imid": -1.0,
+        "mean_risk_difference": -0.10702072764955002
+      },
+      {
+        "delta_alkylator": 2.0,
+        "delta_imid": 0.0,
+        "mean_risk_difference": -0.08880392145574406
+      },
+      {
+        "delta_alkylator": 2.0,
+        "delta_imid": 1.0,
+        "mean_risk_difference": -0.05446467238029269
+      },
+      {
+        "delta_alkylator": 2.0,
+        "delta_imid": 2.0,
+        "mean_risk_difference": -0.007482492274039085
+      }
+    ],
+    "same_delta_rd_range": [
+      -0.007725585102389652,
+      -0.006419891553090903
+    ],
+    "full_differential_delta_rd_range": [
+      -0.1150273969573347,
+      0.10112501313020472
+    ]
+  },
+  "treatment_failure": {
+    "n": 495,
+    "events": 132,
+    "outcome_observed": 409,
+    "mar_aipw_rd_mean": 0.05405723924629415,
+    "mnar_grid": [
+      {
+        "delta_alkylator": -2.0,
+        "delta_imid": -2.0,
+        "mean_risk_difference": -0.02420338390108559
+      },
+      {
+        "delta_alkylator": -2.0,
+        "delta_imid": -1.0,
+        "mean_risk_difference": -0.008088769373539667
+      },
+      {
+        "delta_alkylator": -2.0,
+        "delta_imid": 0.0,
+        "mean_risk_difference": 0.022918491534963645
+      },
+      {
+        "delta_alkylator": -2.0,
+        "delta_imid": 1.0,
+        "mean_risk_difference": 0.06617123933161022
+      },
+      {
+        "delta_alkylator": -2.0,
+        "delta_imid": 2.0,
+        "mean_risk_difference": 0.10589758232340603
+      },
+      {
+        "delta_alkylator": -1.0,
+        "delta_imid": -2.0,
+        "mean_risk_difference": -0.03869898414504948
+      },
+      {
+        "delta_alkylator": -1.0,
+        "delta_imid": -1.0,
+        "mean_risk_difference": -0.02258436961750355
+      },
+      {
+        "delta_alkylator": -1.0,
+        "delta_imid": 0.0,
+        "mean_risk_difference": 0.008422891290999763
+      },
+      {
+        "delta_alkylator": -1.0,
+        "delta_imid": 1.0,
+        "mean_risk_difference": 0.051675639087646316
+      },
+      {
+        "delta_alkylator": -1.0,
+        "delta_imid": 2.0,
+        "mean_risk_difference": 0.09140198207944214
+      },
+      {
+        "delta_alkylator": 0.0,
+        "delta_imid": -2.0,
+        "mean_risk_difference": -0.0660202685043211
+      },
+      {
+        "delta_alkylator": 0.0,
+        "delta_imid": -1.0,
+        "mean_risk_difference": -0.04990565397677519
+      },
+      {
+        "delta_alkylator": 0.0,
+        "delta_imid": 0.0,
+        "mean_risk_difference": -0.018898393068271874
+      },
+      {
+        "delta_alkylator": 0.0,
+        "delta_imid": 1.0,
+        "mean_risk_difference": 0.024354354728374696
+      },
+      {
+        "delta_alkylator": 0.0,
+        "delta_imid": 2.0,
+        "mean_risk_difference": 0.06408069772017051
+      },
+      {
+        "delta_alkylator": 1.0,
+        "delta_imid": -2.0,
+        "mean_risk_difference": -0.10303445018856919
+      },
+      {
+        "delta_alkylator": 1.0,
+        "delta_imid": -1.0,
+        "mean_risk_difference": -0.08691983566102325
+      },
+      {
+        "delta_alkylator": 1.0,
+        "delta_imid": 0.0,
+        "mean_risk_difference": -0.05591257475251995
+      },
+      {
+        "delta_alkylator": 1.0,
+        "delta_imid": 1.0,
+        "mean_risk_difference": -0.012659826955873369
+      },
+      {
+        "delta_alkylator": 1.0,
+        "delta_imid": 2.0,
+        "mean_risk_difference": 0.027066516035922437
+      },
+      {
+        "delta_alkylator": 2.0,
+        "delta_imid": -2.0,
+        "mean_risk_difference": -0.1361681504197504
+      },
+      {
+        "delta_alkylator": 2.0,
+        "delta_imid": -1.0,
+        "mean_risk_difference": -0.12005353589220447
+      },
+      {
+        "delta_alkylator": 2.0,
+        "delta_imid": 0.0,
+        "mean_risk_difference": -0.08904627498370116
+      },
+      {
+        "delta_alkylator": 2.0,
+        "delta_imid": 1.0,
+        "mean_risk_difference": -0.04579352718705458
+      },
+      {
+        "delta_alkylator": 2.0,
+        "delta_imid": 2.0,
+        "mean_risk_difference": -0.006067184195258782
+      }
+    ],
+    "same_delta_rd_range": [
+      -0.02420338390108559,
+      -0.006067184195258782
+    ],
+    "full_differential_delta_rd_range": [
+      -0.1361681504197504,
+      0.10589758232340603
+    ]
+  },
+  "delta_definition": "For patients unobserved at 24 months, delta shifts the log-odds of the event relative to the observed-case outcome model, separately by treatment arm.",
+  "interpretation": "Same-arm deltas represent common MNAR severity; different deltas stress differential loss to follow-up. This is a bias-function analysis, not identification from observed data."
+}

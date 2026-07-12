@@ -1,0 +1,32 @@
+{
+  "mortality": {
+    "horizon_days": 730,
+    "max_inverse_observation_probability": 4.048860769490017,
+    "n_events": 88,
+    "n_observed_at_horizon": 508,
+    "repeats": 20,
+    "risk_PI_plus_IMiD": 0.18058539190828385,
+    "risk_PI_plus_alkylator": 0.2001495215140629,
+    "risk_difference_IMiD_minus_alkylator": -0.019564129605779093,
+    "split_SD_risk_difference": 0.04115017375441276,
+    "split_max_risk_difference": 0.014387236409062948,
+    "split_median_risk_difference": -0.007562171831278178,
+    "split_min_risk_difference": -0.1393599536467666,
+    "standard_error_IF": 0.05092586576151152
+  },
+  "treatment_failure": {
+    "horizon_days": 730,
+    "max_inverse_observation_probability": 3.7176400073004365,
+    "n_events": 176,
+    "n_observed_at_horizon": 525,
+    "repeats": 20,
+    "risk_PI_plus_IMiD": 0.33900267063989087,
+    "risk_PI_plus_alkylator": 0.342799731336474,
+    "risk_difference_IMiD_minus_alkylator": -0.003797060696583113,
+    "split_SD_risk_difference": 0.017536621288671405,
+    "split_max_risk_difference": 0.013679536950159055,
+    "split_median_risk_difference": -0.0016293809301087259,
+    "split_min_risk_difference": -0.07042056748986514,
+    "standard_error_IF": 0.04995234247110826
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "interpretation": "Associational stress test only; ASCT is a post-baseline mediator/event, not a baseline confounder.",
+  "n_baseline": 495,
+  "deaths_baseline": 80,
+  "n_landmark_365": 444,
+  "deaths_after_landmark": 55,
+  "incorrect_future_ASCT_as_baseline": {
+    "treatment": {
+      "hazard_ratio": 1.3593648142543346,
+      "ci95_low": 0.852880967575411,
+      "ci95_high": 2.1666243807572534,
+      "p": 0.19674829619561207
+    },
+    "asct_within_365_as_if_baseline": {
+      "hazard_ratio": 0.366502737244335,
+      "ci95_low": 0.22665265761064957,
+      "ci95_high": 0.5926436417010214,
+      "p": 4.248017573882216e-05
+    }
+  },
+  "landmark_365": {
+    "treatment": {
+      "hazard_ratio": 1.520499895769126,
+      "ci95_low": 0.8651742043954046,
+      "ci95_high": 2.672201645967385,
+      "p": 0.14523760430403687
+    },
+    "asct_before_landmark": {
+      "hazard_ratio": 0.4189001555940369,
+      "ci95_low": 0.2384568133915199,
+      "ci95_high": 0.7358872990917388,
+      "p": 0.0024719274989555436
+    }
+  },
+  "time_varying_ASCT": {
+    "treatment": {
+      "hazard_ratio": 1.3043382571349103,
+      "ci95_low": 0.8252473417626643,
+      "ci95_high": 2.061561671185628,
+      "p": 0.25528989507040395
+    },
+    "asct_tv": {
+      "hazard_ratio": 0.4471571366042257,
+      "ci95_low": 0.27610243450314864,
+      "ci95_high": 0.7241859535787973,
+      "p": 0.0010685880757366256
+    }
+  }
+}

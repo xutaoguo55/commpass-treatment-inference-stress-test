@@ -1,0 +1,130 @@
+{
+  "mortality": {
+    "horizon_days": 730,
+    "n": 500,
+    "events": 74,
+    "observed_at_horizon": 408,
+    "average_risk_difference": 0.004895816750241038,
+    "repeat_split_SD_average_effect": 0.008943604042571331,
+    "pc1_to_pc5_global_wald_statistic": 1.2777266647729362,
+    "pc1_to_pc5_global_wald_p": 0.9372068137197967,
+    "pc_coefficients_per_SD": {
+      "PC1": 0.020729113007025003,
+      "PC2": -0.0396056485064316,
+      "PC3": 0.007160588443780252,
+      "PC4": -0.0009563117075414157,
+      "PC5": 0.015092766004527573
+    },
+    "molecular_states": [
+      {
+        "state": 1,
+        "n": 123,
+        "n_PI_plus_alkylator": 42,
+        "n_PI_plus_IMiD": 81,
+        "events": 15,
+        "risk_difference": -0.04942968164316906,
+        "standard_error_IF": 0.0812573364282629,
+        "ci95_low": -0.20869406104256433,
+        "ci95_high": 0.10983469775622622
+      },
+      {
+        "state": 2,
+        "n": 143,
+        "n_PI_plus_alkylator": 54,
+        "n_PI_plus_IMiD": 89,
+        "events": 12,
+        "risk_difference": 0.027846504426032846,
+        "standard_error_IF": 0.055976889938484174,
+        "ci95_low": -0.08186819985339615,
+        "ci95_high": 0.13756120870546185
+      },
+      {
+        "state": 3,
+        "n": 117,
+        "n_PI_plus_alkylator": 37,
+        "n_PI_plus_IMiD": 80,
+        "events": 14,
+        "risk_difference": -0.023068469156737204,
+        "standard_error_IF": 0.07552409546801672,
+        "ci95_low": -0.17109569627405,
+        "ci95_high": 0.12495875796057558
+      },
+      {
+        "state": 4,
+        "n": 117,
+        "n_PI_plus_alkylator": 38,
+        "n_PI_plus_IMiD": 79,
+        "events": 33,
+        "risk_difference": 0.06192068355252882,
+        "standard_error_IF": 0.1141240740436805,
+        "ci95_low": -0.16176250157308497,
+        "ci95_high": 0.2856038686781426
+      }
+    ],
+    "interpretation_rule": "State contrasts are descriptive unless the global interaction gate and stability checks pass."
+  },
+  "treatment_failure": {
+    "horizon_days": 730,
+    "n": 500,
+    "events": 144,
+    "observed_at_horizon": 423,
+    "average_risk_difference": 0.015124264005522005,
+    "repeat_split_SD_average_effect": 0.010037788049831789,
+    "pc1_to_pc5_global_wald_statistic": 3.101682800766555,
+    "pc1_to_pc5_global_wald_p": 0.6843127748684431,
+    "pc_coefficients_per_SD": {
+      "PC1": 0.04376870647791146,
+      "PC2": -0.06564845367330388,
+      "PC3": 0.007016416049983678,
+      "PC4": 0.005990997669915857,
+      "PC5": 0.05509499120136996
+    },
+    "molecular_states": [
+      {
+        "state": 1,
+        "n": 123,
+        "n_PI_plus_alkylator": 42,
+        "n_PI_plus_IMiD": 81,
+        "events": 36,
+        "risk_difference": 0.022855107052551716,
+        "standard_error_IF": 0.09908969010370883,
+        "ci95_low": -0.17136068555071757,
+        "ci95_high": 0.21707089965582102
+      },
+      {
+        "state": 2,
+        "n": 143,
+        "n_PI_plus_alkylator": 54,
+        "n_PI_plus_IMiD": 89,
+        "events": 31,
+        "risk_difference": 0.006975725191264271,
+        "standard_error_IF": 0.0917057223404189,
+        "ci95_low": -0.17276749059595678,
+        "ci95_high": 0.18671894097848532
+      },
+      {
+        "state": 3,
+        "n": 117,
+        "n_PI_plus_alkylator": 37,
+        "n_PI_plus_IMiD": 80,
+        "events": 29,
+        "risk_difference": -0.033464414917218605,
+        "standard_error_IF": 0.09947765462546204,
+        "ci95_low": -0.22844061798312423,
+        "ci95_high": 0.16151178814868702
+      },
+      {
+        "state": 4,
+        "n": 117,
+        "n_PI_plus_alkylator": 38,
+        "n_PI_plus_IMiD": 79,
+        "events": 48,
+        "risk_difference": 0.06554497160906776,
+        "standard_error_IF": 0.12148913694322974,
+        "ci95_low": -0.17257373679966254,
+        "ci95_high": 0.30366368001779803
+      }
+    ],
+    "interpretation_rule": "State contrasts are descriptive unless the global interaction gate and stability checks pass."
+  }
+}

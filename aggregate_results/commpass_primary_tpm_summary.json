@@ -1,0 +1,10 @@
+{
+  "n_cases": 500,
+  "n_bone_marrow": 498,
+  "n_genes": 60660,
+  "matrix_shape": [
+    500,
+    60660
+  ],
+  "output": "analysis/derived/commpass_primary_tpm_matrix.npz"
+}

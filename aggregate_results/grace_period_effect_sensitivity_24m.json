@@ -1,0 +1,140 @@
+{
+  "1": {
+    "n": 495,
+    "n_PI_plus_IMiD": 297,
+    "n_PI_plus_alkylator": 198,
+    "mortality": {
+      "events": 63,
+      "observed_at_24m": 395,
+      "risk_difference_mean": 0.05209746221425564,
+      "risk_difference_split_SD": 0.05122753874456445,
+      "standard_error_IF_mean": 0.0693951678933949,
+      "ci95_low_approx": -0.08391706685679835,
+      "ci95_high_approx": 0.18811199128530964
+    },
+    "treatment_failure": {
+      "events": 132,
+      "observed_at_24m": 409,
+      "risk_difference_mean": 0.05176388872477335,
+      "risk_difference_split_SD": 0.05862864735320956,
+      "standard_error_IF_mean": 0.08864516627856941,
+      "ci95_low_approx": -0.12198063718122268,
+      "ci95_high_approx": 0.2255084146307694
+    }
+  },
+  "7": {
+    "n": 533,
+    "n_PI_plus_IMiD": 317,
+    "n_PI_plus_alkylator": 216,
+    "mortality": {
+      "events": 69,
+      "observed_at_24m": 428,
+      "risk_difference_mean": 0.06255071995970603,
+      "risk_difference_split_SD": 0.05101200773264529,
+      "standard_error_IF_mean": 0.07198462211764396,
+      "ci95_low_approx": -0.07853913939087613,
+      "ci95_high_approx": 0.20364057931028817
+    },
+    "treatment_failure": {
+      "events": 146,
+      "observed_at_24m": 443,
+      "risk_difference_mean": 0.03329355133952566,
+      "risk_difference_split_SD": 0.03995210575473757,
+      "standard_error_IF_mean": 0.07077666689239141,
+      "ci95_low_approx": -0.1054287157695615,
+      "ci95_high_approx": 0.17201581844861283
+    }
+  },
+  "14": {
+    "n": 558,
+    "n_PI_plus_IMiD": 335,
+    "n_PI_plus_alkylator": 223,
+    "mortality": {
+      "events": 75,
+      "observed_at_24m": 449,
+      "risk_difference_mean": 0.02095188238419048,
+      "risk_difference_split_SD": 0.009573537660818417,
+      "standard_error_IF_mean": 0.05140763479377837,
+      "ci95_low_approx": -0.07980708181161512,
+      "ci95_high_approx": 0.12171084657999608
+    },
+    "treatment_failure": {
+      "events": 154,
+      "observed_at_24m": 464,
+      "risk_difference_mean": 0.010225533159607924,
+      "risk_difference_split_SD": 0.034839155362850885,
+      "standard_error_IF_mean": 0.06309875438940349,
+      "ci95_low_approx": -0.11344802544362291,
+      "ci95_high_approx": 0.13389909176283876
+    }
+  },
+  "30": {
+    "n": 596,
+    "n_PI_plus_IMiD": 381,
+    "n_PI_plus_alkylator": 215,
+    "mortality": {
+      "events": 79,
+      "observed_at_24m": 479,
+      "risk_difference_mean": 0.01324078045814762,
+      "risk_difference_split_SD": 0.04949969172996533,
+      "standard_error_IF_mean": 0.06056668934752103,
+      "ci95_low_approx": -0.1054699306629936,
+      "ci95_high_approx": 0.13195149157928884
+    },
+    "treatment_failure": {
+      "events": 162,
+      "observed_at_24m": 496,
+      "risk_difference_mean": 0.002805695613753248,
+      "risk_difference_split_SD": 0.014676845104125823,
+      "standard_error_IF_mean": 0.050157399442495476,
+      "ci95_low_approx": -0.09550280729353788,
+      "ci95_high_approx": 0.10111419852104439
+    }
+  },
+  "60": {
+    "n": 623,
+    "n_PI_plus_IMiD": 405,
+    "n_PI_plus_alkylator": 218,
+    "mortality": {
+      "events": 87,
+      "observed_at_24m": 502,
+      "risk_difference_mean": -0.011857903218214637,
+      "risk_difference_split_SD": 0.036933593235512575,
+      "standard_error_IF_mean": 0.04952280576083746,
+      "ci95_low_approx": -0.10892260250945604,
+      "ci95_high_approx": 0.08520679607302678
+    },
+    "treatment_failure": {
+      "events": 173,
+      "observed_at_24m": 519,
+      "risk_difference_mean": 0.0005933317693662688,
+      "risk_difference_split_SD": 0.012049898658501715,
+      "standard_error_IF_mean": 0.048968821380404134,
+      "ci95_low_approx": -0.09538555813622583,
+      "ci95_high_approx": 0.09657222167495837
+    }
+  },
+  "90": {
+    "n": 629,
+    "n_PI_plus_IMiD": 418,
+    "n_PI_plus_alkylator": 211,
+    "mortality": {
+      "events": 88,
+      "observed_at_24m": 508,
+      "risk_difference_mean": -0.016611877037184256,
+      "risk_difference_split_SD": 0.044275958138022556,
+      "standard_error_IF_mean": 0.049995852417784856,
+      "ci95_low_approx": -0.11460374777604257,
+      "ci95_high_approx": 0.08137999370167406
+    },
+    "treatment_failure": {
+      "events": 176,
+      "observed_at_24m": 525,
+      "risk_difference_mean": -0.0036985607164416743,
+      "risk_difference_split_SD": 0.024567044990994862,
+      "standard_error_IF_mean": 0.05326716413722944,
+      "ci95_low_approx": -0.10810220242541138,
+      "ci95_high_approx": 0.10070508099252803
+    }
+  }
+}

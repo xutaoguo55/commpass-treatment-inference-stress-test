@@ -1,0 +1,54 @@
+{
+  "age_available": 995,
+  "asct_within_365d": 467,
+  "deaths_with_day": 191,
+  "ecog_available": 818,
+  "initial_agent_patient_counts": {
+    "Bendamustine": 1,
+    "Bortezomib": 693,
+    "Carfilzomib": 65,
+    "Cyclophosphamide": 243,
+    "Daratumumab": 5,
+    "Dexamethasone": 763,
+    "Doxorubicin": 7,
+    "Elotuzumab": 2,
+    "Lenalidomide": 472,
+    "Melphalan": 53,
+    "Other": 32,
+    "Prednisone": 53,
+    "Thalidomide": 23
+  },
+  "initial_regimen_counts": {
+    "IMiD_without_PI": 76,
+    "PI_plus_IMiD": 418,
+    "PI_plus_alkylator": 211,
+    "PI_without_IMiD_or_alkylator": 120,
+    "other_or_unclassifiable": 170
+  },
+  "iss_available": 967,
+  "iss_counts": {
+    "I": 348,
+    "II": 353,
+    "III": 266,
+    "Unknown": 28
+  },
+  "median_age": 63,
+  "median_last_followup_days": 778,
+  "molecular_core_complete": 626,
+  "n_cases": 995,
+  "open_primary_expression_available": 766,
+  "race_available": 995,
+  "race_counts": {
+    "asian": 14,
+    "black": 138,
+    "other_or_unknown": 213,
+    "white": 630
+  },
+  "race_known": 782,
+  "second_line_with_day": 254,
+  "sex_available": 995,
+  "sex_counts": {
+    "female": 393,
+    "male": 602
+  }
+}

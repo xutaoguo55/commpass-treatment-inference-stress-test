@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite the archived release and the associated manuscript."
+title: "CoMMpass treatment-inference stress test"
+type: software
+version: 1.0.0
+date-released: 2026-07-12
+license: MIT
+authors:
+  - family-names: Wei
+    given-names: Xiaolei
+  - family-names: Zheng
+    given-names: Haiqing
+  - family-names: Jiang
+    given-names: Hongbing
+  - family-names: Huang
+    given-names: Junwei
+  - family-names: Wei
+    given-names: Qi
+  - family-names: Wei
+    given-names: Yongqiang
+  - family-names: Feng
+    given-names: Ru
+  - family-names: Guo
+    given-names: Xutao
+    orcid: "https://orcid.org/0000-0001-6191-2204"
+repository-code: "https://github.com/xutaoguo55/commpass-treatment-inference-stress-test"

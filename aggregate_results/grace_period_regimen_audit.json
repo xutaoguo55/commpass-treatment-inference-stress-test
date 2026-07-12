@@ -1,0 +1,177 @@
+{
+  "windows_days": [
+    1,
+    7,
+    14,
+    30,
+    60,
+    90
+  ],
+  "class_counts": {
+    "1": {
+      "PI_plus_IMiD": 297,
+      "other_or_unclassifiable": 237,
+      "PI_plus_alkylator": 198,
+      "PI_without_IMiD_or_alkylator": 178,
+      "IMiD_without_PI": 85
+    },
+    "7": {
+      "PI_plus_IMiD": 317,
+      "PI_plus_alkylator": 216,
+      "other_or_unclassifiable": 199,
+      "PI_without_IMiD_or_alkylator": 178,
+      "IMiD_without_PI": 85
+    },
+    "14": {
+      "PI_plus_IMiD": 335,
+      "PI_plus_alkylator": 223,
+      "other_or_unclassifiable": 186,
+      "PI_without_IMiD_or_alkylator": 165,
+      "IMiD_without_PI": 86
+    },
+    "30": {
+      "PI_plus_IMiD": 381,
+      "PI_plus_alkylator": 215,
+      "other_or_unclassifiable": 177,
+      "PI_without_IMiD_or_alkylator": 139,
+      "IMiD_without_PI": 83
+    },
+    "60": {
+      "PI_plus_IMiD": 405,
+      "PI_plus_alkylator": 218,
+      "other_or_unclassifiable": 171,
+      "PI_without_IMiD_or_alkylator": 124,
+      "IMiD_without_PI": 77
+    },
+    "90": {
+      "PI_plus_IMiD": 418,
+      "PI_plus_alkylator": 211,
+      "other_or_unclassifiable": 170,
+      "PI_without_IMiD_or_alkylator": 120,
+      "IMiD_without_PI": 76
+    }
+  },
+  "transitions": {
+    "day1_to_day90": {
+      "IMiD_without_PI": {
+        "IMiD_without_PI": 65,
+        "PI_plus_IMiD": 20
+      },
+      "PI_plus_IMiD": {
+        "PI_plus_IMiD": 297
+      },
+      "PI_plus_alkylator": {
+        "PI_plus_IMiD": 26,
+        "PI_plus_alkylator": 172
+      },
+      "PI_without_IMiD_or_alkylator": {
+        "PI_plus_IMiD": 52,
+        "PI_plus_alkylator": 16,
+        "PI_without_IMiD_or_alkylator": 110
+      },
+      "other_or_unclassifiable": {
+        "IMiD_without_PI": 11,
+        "PI_plus_IMiD": 23,
+        "PI_plus_alkylator": 23,
+        "PI_without_IMiD_or_alkylator": 10,
+        "other_or_unclassifiable": 170
+      }
+    },
+    "day7_to_day90": {
+      "IMiD_without_PI": {
+        "IMiD_without_PI": 67,
+        "PI_plus_IMiD": 18
+      },
+      "PI_plus_IMiD": {
+        "PI_plus_IMiD": 317
+      },
+      "PI_plus_alkylator": {
+        "PI_plus_IMiD": 28,
+        "PI_plus_alkylator": 188
+      },
+      "PI_without_IMiD_or_alkylator": {
+        "PI_plus_IMiD": 46,
+        "PI_plus_alkylator": 15,
+        "PI_without_IMiD_or_alkylator": 117
+      },
+      "other_or_unclassifiable": {
+        "IMiD_without_PI": 9,
+        "PI_plus_IMiD": 9,
+        "PI_plus_alkylator": 8,
+        "PI_without_IMiD_or_alkylator": 3,
+        "other_or_unclassifiable": 170
+      }
+    },
+    "day14_to_day90": {
+      "IMiD_without_PI": {
+        "IMiD_without_PI": 71,
+        "PI_plus_IMiD": 15
+      },
+      "PI_plus_IMiD": {
+        "PI_plus_IMiD": 335
+      },
+      "PI_plus_alkylator": {
+        "PI_plus_IMiD": 28,
+        "PI_plus_alkylator": 195
+      },
+      "PI_without_IMiD_or_alkylator": {
+        "PI_plus_IMiD": 36,
+        "PI_plus_alkylator": 10,
+        "PI_without_IMiD_or_alkylator": 119
+      },
+      "other_or_unclassifiable": {
+        "IMiD_without_PI": 5,
+        "PI_plus_IMiD": 4,
+        "PI_plus_alkylator": 6,
+        "PI_without_IMiD_or_alkylator": 1,
+        "other_or_unclassifiable": 170
+      }
+    },
+    "day30_to_day90": {
+      "IMiD_without_PI": {
+        "IMiD_without_PI": 75,
+        "PI_plus_IMiD": 8
+      },
+      "PI_plus_IMiD": {
+        "PI_plus_IMiD": 381
+      },
+      "PI_plus_alkylator": {
+        "PI_plus_IMiD": 15,
+        "PI_plus_alkylator": 200
+      },
+      "PI_without_IMiD_or_alkylator": {
+        "PI_plus_IMiD": 12,
+        "PI_plus_alkylator": 8,
+        "PI_without_IMiD_or_alkylator": 119
+      },
+      "other_or_unclassifiable": {
+        "IMiD_without_PI": 1,
+        "PI_plus_IMiD": 2,
+        "PI_plus_alkylator": 3,
+        "PI_without_IMiD_or_alkylator": 1,
+        "other_or_unclassifiable": 170
+      }
+    },
+    "day60_to_day90": {
+      "IMiD_without_PI": {
+        "IMiD_without_PI": 76,
+        "PI_plus_IMiD": 1
+      },
+      "PI_plus_IMiD": {
+        "PI_plus_IMiD": 405
+      },
+      "PI_plus_alkylator": {
+        "PI_plus_IMiD": 7,
+        "PI_plus_alkylator": 211
+      },
+      "PI_without_IMiD_or_alkylator": {
+        "PI_plus_IMiD": 4,
+        "PI_without_IMiD_or_alkylator": 120
+      },
+      "other_or_unclassifiable": {
+        "PI_plus_IMiD": 1,
+        "other_or_unclassifiable": 170
+      }
+    }
+  }
+}

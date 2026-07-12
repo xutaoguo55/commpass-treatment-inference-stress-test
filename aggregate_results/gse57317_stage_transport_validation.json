@@ -1,0 +1,20 @@
+{
+  "source_score": "top 200 unique genes by absolute outcome-blind CoMMpass PC1 loading",
+  "normalization": "outcome-blind log2(x+1) for raw-like intensity scale, then within-GSE57317 gene z-scores and final score z-score",
+  "external_cohort": "GSE57317, 55 previously treated TT6 multiple-myeloma patients",
+  "n": 55,
+  "deaths": 43,
+  "n_signature_genes_mapped_and_used": 191,
+  "harrell_c_index": 0.42655935613682094,
+  "harrell_c_index_bootstrap_ci95": [
+    0.33802704568950886,
+    0.5164306171470805
+  ],
+  "cox_hazard_ratio_per_external_score_sd": 0.7564788917202997,
+  "cox_hr_robust_ci95": [
+    0.5472360379135618,
+    1.0457284863771412
+  ],
+  "cox_p_robust": 0.09115474913170941,
+  "interpretation_boundary": "Small independent test of frozen prognostic direction after unsupervised platform harmonization; not a locked absolute-risk model and no treatment-effect validation."
+}
